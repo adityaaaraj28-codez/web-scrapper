@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="VideoPipeline.Api/VideoPipeline.Api.csproj" Id="2263affe-2376-4d63-a960-7cac914daf9f" />
+  <Project Path="VideoPipeline.Data/VideoPipeline.Data.csproj" />
+  <Project Path="VideoPipeline.Orchestrator/VideoPipeline.Orchestrator.csproj" />
+  <Project Path="VideoPipeline.Scraper/VideoPipeline.Scraper.csproj" Id="48ac8215-ece2-4d9e-8f15-b8c4750b780b" />
+</Solution>
